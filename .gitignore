@@ -1,0 +1,47 @@
+# Unity'nin yeniden üretebildiği klasörler
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Bb]uilds/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Kod düzenleyicilerin dosyaları
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.pidb
+*.booproj
+
+# Unity günlükleri ve hata ayıklama çıktıları
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+crashlytics-build.properties
+*_BackUpThisFolder_ButDontShipItWithYourGame/
+*_BurstDebugInformation_DoNotShip/
+
+# İşletim sistemi dosyaları
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Web sürümü "docs" klasöründe durur ve depoya girer.
+
+# Asset Store paketi: lisansı gereği herkese açık depoya konmaz, oyun da kullanmıyor.
+/Assets/Cobble Games/
+/Assets/Cobble Games.meta
+
+# Modelin 115 MB'lık asıl dosyası (GitHub sınırı 100 MB). Oyun hafif kopyasını kullanır.
+*.glb
+*.glb.meta
+
+# Web derlemesinin ara dosyalari
+/Data/

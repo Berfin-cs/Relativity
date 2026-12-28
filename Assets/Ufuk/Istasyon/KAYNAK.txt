@@ -1,0 +1,8 @@
+Bu klasördeki model:
+"Sci-Fi Space Station", Helindu
+https://sketchfab.com/3d-models/sci-fi-space-station-f6b9106fffc64fec93cabc17492cb2e4
+Lisans: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+Yapılan değişiklikler: üçgen sayısı 2,1 milyondan yaklaşık 130 bine indirildi,
+düz renkler tek palet dokusunda toplandı, dokular 512 piksele küçültüldü,
+dönen halka ayrı parça yapıldı.
