@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en-us">
+<html lang="tr">
   <head>
     <meta charset="utf-8">
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-    <title>Unity Web Player | Relativity</title>
+    <title>Relativity</title>
     <link rel="shortcut icon" href="TemplateData/favicon.ico">
     <link rel="stylesheet" href="TemplateData/style.css">
   </head>
@@ -115,8 +115,13 @@
 
       } else {
         // Desktop style: Render the game canvas container in a window that can be maximized to fullscreen:
-        fullscreenContainer.style.width = "1280px";
-        fullscreenContainer.style.height = "720px";
+        function boyutla() {
+          var en = Math.min(1280, window.innerWidth, (window.innerHeight - 38) * 16 / 9);
+          fullscreenContainer.style.width = Math.floor(en) + "px";
+          fullscreenContainer.style.height = Math.floor(en * 9 / 16) + "px";
+        }
+        window.addEventListener("resize", boyutla);
+        boyutla();
       }
 
 

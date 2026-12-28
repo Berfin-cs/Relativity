@@ -35,7 +35,26 @@ public static class WebYayini
         secenek.options = BuildOptions.None;
         BuildSummary ozet = BuildPipeline.BuildPlayer(secenek).summary;
 
+        if (ozet.result == BuildResult.Succeeded) SayfayiDuzelt("docs/index.html");
         if (ozet.result == BuildResult.Succeeded) Debug.Log("Web sürümü docs klasöründe hazır: " + ozet.totalSize / 1000000 + " MB");
         else Debug.LogError("Web derlemesi tamamlanmadı. Konsoldaki ilk kırmızı hataya bak.");
+    }
+
+    /// Unity'nin sayfası sabit 1280 piksel, dar pencerede kenarlar kesiliyor. Oyunu pencereye sığdırır.
+    static void SayfayiDuzelt(string yol)
+    {
+        string s = File.ReadAllText(yol).Replace("\r\n", "\n");
+        const string eski = "        fullscreenContainer.style.width = \"1280px\";\n        fullscreenContainer.style.height = \"720px\";";
+        const string yeni =
+            "        function boyutla() {\n" +
+            "          var en = Math.min(1280, window.innerWidth, (window.innerHeight - 38) * 16 / 9);\n" +
+            "          fullscreenContainer.style.width = Math.floor(en) + \"px\";\n" +
+            "          fullscreenContainer.style.height = Math.floor(en * 9 / 16) + \"px\";\n" +
+            "        }\n" +
+            "        window.addEventListener(\"resize\", boyutla);\n" +
+            "        boyutla();";
+        if (!s.Contains(eski)) Debug.LogWarning("Web sayfası beklenenden farklı, pencereye sığdırma eklenemedi.");
+        s = s.Replace(eski, yeni).Replace("Unity Web Player | ", "").Replace("lang=\"en-us\"", "lang=\"tr\"");
+        File.WriteAllText(yol, s);
     }
 }
