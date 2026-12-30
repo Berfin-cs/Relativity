@@ -50,7 +50,7 @@ Oyun yalnızca klavyeyle bitirilebilir ve ses kapalıyken de anlaşılır.
 
 | Varlık | Kaynak | Lisans |
 | --- | --- | --- |
-| Kod ve shader | Claude yardımıyla bu proje için yazıldı | © 2026 Berfin Erdem. Tüm hakları saklıdır, izinsiz kullanılamaz. |
+| Kod ve shader | Claude yardımıyla bu proje için yazıldı | © 2026 Berfin Erdem. |
 | Sesler | Kodla üretiliyor, ses dosyası yok | Projeyle aynı |
 | Gemi modeli | ["Sci-Fi Space Station", Helindu](https://sketchfab.com/3d-models/sci-fi-space-station-f6b9106fffc64fec93cabc17492cb2e4). Üçgen sayısı ve dokuları küçültüldü, halkası ayrıldı. | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Sonda | Unity'nin hazır 3D şekli | Unity kullanım koşulları |
